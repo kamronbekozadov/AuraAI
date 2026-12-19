@@ -1,0 +1,9 @@
+{
+  "appId": "uz.aura.ai",
+  "appName": "Aura AI",
+  "webDir": "dist",
+  "server": {
+    "cleartext": true,
+    "allowNavigation": ["localhost", "127.0.0.1"]
+  }
+}
